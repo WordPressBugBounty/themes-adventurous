@@ -1,4 +1,4 @@
-# Copyright (C) 2016-2025 Catch Themes and Dan Frolec
+# Copyright (C) 2016-2026 Catch Themes and Dan Frolec
 # This file is distributed under the  GNU General Public License.
 msgid ""
 msgstr ""
