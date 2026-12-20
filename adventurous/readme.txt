@@ -2,8 +2,8 @@
 Contributors: catchthemes
 Tags: black, blue, gray, green, white, dark,light, one-column, two-columns, left-sidebar, right-sidebar, fixed-layout, fluid-layout, responsive-layout, custom-background, custom-colors, custom-header, custom-menu, featured-image-header, featured-images, flexible-header, front-page-post-form, full-width-template, post-formats, sticky-post, theme-options, threaded-comments, translation-ready, holiday, photoblogging
 Requires at least: 5.9
-Tested up to: 7.0
-Requires PHP: 5.6
+Tested up to: 7.2
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,10 @@ You can check our Theme Demo at https://catchthemes.com/demo/adventurous/
 For more FAQs, visit https://catchthemes.com/frequently-asked-questions/
 
 == Changelog ==
+
+= 3.6.2 (Released: December 20, 2026) =
+* Updated: Tested with WordPress 7.2
+* Updated: Raised the minimum PHP version to 7.4
 
 = 3.6.1 (Released: May 25, 2026) =
 * Updated: WordPress 7.0 ready
